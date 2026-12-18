@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Archivo";src:url("../../fontes/Archivo-variable.ttf");font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"IBM Plex Sans",sans-serif}
+.s{display:none;width:1080px;height:1350px;position:relative;overflow:hidden}
+.mono{font:500 20px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+h1{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1.02}
+.lg svg{display:block;width:100%;height:auto}
+</style></head><body>
+
+<!-- A: editorial claro -->
+<div class="s" id="A" style="background:#F6F7FA;color:#0F1526">
+ <div class="lg" style="position:absolute;left:90px;top:90px;width:230px">{{POS}}</div>
+ <div class="mono" style="position:absolute;right:90px;top:104px;color:#445578">01 / 06</div>
+ <div style="position:absolute;left:90px;right:90px;top:200px;height:2px;background:#0F1526;opacity:.12"></div>
+ <h1 style="position:absolute;left:90px;right:90px;bottom:300px;font-size:128px">Tecnologia e marketing,<br>numa só <span style="color:#007AFF">estratégia.</span></h1>
+ <div style="position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid rgba(15,21,38,.12);padding-top:34px">
+  <div style="font:300 30px/1.4 'IBM Plex Sans';color:#445578;max-width:620px">Para o seu negócio crescer com método, não com post solto.</div>
+  <div class="mono" style="color:#007AFF">@dynamis.growth</div>
+ </div>
+</div>
+
+<!-- B: navy sólido -->
+<div class="s" id="B" style="background:#0F1526;color:#fff">
+ <div style="position:absolute;left:0;top:0;bottom:0;width:14px;background:#007AFF"></div>
+ <div class="lg" style="position:absolute;left:100px;top:96px;width:230px">{{NEG}}</div>
+ <h1 style="position:absolute;left:100px;right:100px;top:430px;font-size:122px;text-transform:uppercase;letter-spacing:-.035em;line-height:.98">Crescer<br>com <span style="color:#4DA3FF">método.</span></h1>
+ <div style="position:absolute;left:100px;right:100px;bottom:96px;display:flex;justify-content:space-between;align-items:flex-end">
+  <div style="font:300 30px/1.4 'IBM Plex Sans';color:#A9B3C9;max-width:560px">Estratégia, tecnologia e marketing sob o mesmo teto.</div>
+  <div class="mono" style="color:#A9B3C9">@dynamis.growth</div>
+ </div>
+</div>
+
+<!-- C: símbolo gigante recortado -->
+<div class="s" id="C" style="background:#007AFF;color:#fff">
+ <div style="position:absolute;left:-90px;top:120px;width:1250px;opacity:.10">{{SYMW}}</div>
+ <div class="lg" style="position:absolute;left:90px;top:90px;width:230px">{{MB}}</div>
+ <h1 style="position:absolute;left:90px;right:90px;bottom:310px;font-size:132px">Seu negócio<br>merece uma<br>estratégia.</h1>
+ <div style="position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid rgba(255,255,255,.35);padding-top:34px">
+  <div style="font:400 30px/1.4 'IBM Plex Sans';max-width:620px">Tecnologia e marketing trabalhando juntos.</div>
+  <div class="mono">@dynamis.growth</div>
+ </div>
+</div>
+<script>var k=location.hash.slice(1)||"A";document.getElementById(k).style.display="block";</script>
+</body></html>
